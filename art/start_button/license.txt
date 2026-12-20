@@ -1,0 +1,11 @@
+Model Information:
+* title:	Start Button
+* source:	https://sketchfab.com/3d-models/start-button-9bfba08962554af981d05290521c7d8c
+* author:	annamufa (https://sketchfab.com/annamufa)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Start Button" (https://sketchfab.com/3d-models/start-button-9bfba08962554af981d05290521c7d8c) by annamufa (https://sketchfab.com/annamufa) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

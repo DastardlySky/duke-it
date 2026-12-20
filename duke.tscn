@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cryont3s3cl4"]
+
+[ext_resource type="ArrayMesh" uid="uid://bsosjwqrpl462" path="res://duke.tres" id="1_oje1h"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ngxse"]
+radius = 0.087402344
+height = 0.50974274
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qwkct"]
+radius = 0.1430664
+height = 0.39537048
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3sa8v"]
+radius = 0.1538086
+height = 0.3076172
+
+[node name="Duke" type="StaticBody3D" unique_id=1518197628]
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1361688566]
+transform = Transform3D(1.9106854e-13, 100, 4.371139e-06, 4.371139e-06, -4.371139e-06, 100, 100, 0, -4.371139e-06, 0, 0, 0)
+mesh = ExtResource("1_oje1h")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1141408853]
+transform = Transform3D(0.9665544, -0.2564617, 0, 0.2564617, 0.9665544, 0, 0, 0, 1, -0.36668384, 1.955142, 0)
+shape = SubResource("CapsuleShape3D_ngxse")
+debug_color = Color(0, 7.4122334, 18.892157, 1)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=80627919]
+transform = Transform3D(0.9922577, 0.12419572, 0, -0.12419572, 0.9922577, 0, 0, 0, 1, 0.4281778, 2.2165942, 0)
+shape = SubResource("CapsuleShape3D_ngxse")
+debug_color = Color(0, 7.4122334, 18.892157, 1)
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=1890068388]
+transform = Transform3D(-4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0, 1, -0.3858719, 1.9000589, 0)
+shape = SubResource("CapsuleShape3D_qwkct")
+debug_color = Color(0, 0.6, 0.69803923, 1)
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=1342186103]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.43792814, 2.2721539, 0)
+shape = SubResource("CapsuleShape3D_3sa8v")
+debug_color = Color(0, 11.708403, 13.469126, 1)

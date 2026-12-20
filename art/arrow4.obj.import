@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cl2xf0peyyymt"
+path="res://.godot/imported/arrow4.obj-93eb59054b7ca2574a2be30c6f9f1fcb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/arrow4.obj-93eb59054b7ca2574a2be30c6f9f1fcb.mesh"]
+
+source_file="res://art/arrow4.obj"
+dest_files=["res://.godot/imported/arrow4.obj-93eb59054b7ca2574a2be30c6f9f1fcb.mesh", "res://.godot/imported/arrow4.obj-93eb59054b7ca2574a2be30c6f9f1fcb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

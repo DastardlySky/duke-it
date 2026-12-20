@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://cnr8frtc41rsx"]
+
+[ext_resource type="Script" uid="uid://cxjwxfpq6qxu5" path="res://cone.gd" id="1_gvldi"]
+[ext_resource type="ArrayMesh" uid="uid://bb3t7s6j5hgy3" path="res://art/construction-cone.fbx" id="1_u0elp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rc6p4"]
+size = Vector3(0.20629883, 0.03265381, 0.16874695)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_77a7w"]
+size = Vector3(0.19035082, 0.01, 0.4472931)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_rc6p4"]
+radius = 0.1405948
+
+[node name="Cone" type="RigidBody3D" unique_id=1552980548]
+script = ExtResource("1_gvldi")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1514316561]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0.024719238, 0)
+mesh = ExtResource("1_u0elp")
+
+[node name="Roof" type="CollisionShape3D" parent="." unique_id=754297362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0004014969, 0.45004272, -0.0008443594)
+shape = SubResource("BoxShape3D_rc6p4")
+debug_color = Color(0, 11.708403, 13.469126, 1)
+
+[node name="Wall-1-" type="CollisionShape3D" parent="." unique_id=1017513988]
+transform = Transform3D(1, 0, 0, 0, -0.25148875, -0.9678602, 0, 0.9678602, -0.25148875, 0.0030533671, 0.25035036, -0.14576796)
+shape = SubResource("BoxShape3D_77a7w")
+debug_color = Color(0, 11.708403, 13.469126, 1)
+
+[node name="Wall-2-" type="CollisionShape3D" parent="." unique_id=1076938735]
+transform = Transform3D(-1, -2.3560884e-07, 2.198585e-08, 3.7973752e-08, -0.2514888, -0.9678602, 2.335656e-07, -0.9678602, 0.2514888, -0.0035187453, 0.24629349, 0.15159705)
+shape = SubResource("BoxShape3D_77a7w")
+debug_color = Color(0, 11.708403, 13.469126, 1)
+
+[node name="Wall-3-" type="CollisionShape3D" parent="." unique_id=1250301607]
+transform = Transform3D(7.064492e-08, -0.9678602, 0.2514888, 3.7973752e-08, -0.2514888, -0.9678602, 1, 7.792439e-08, 1.8986876e-08, 0.14569083, 0.24629349, 0.0023874855)
+shape = SubResource("BoxShape3D_77a7w")
+debug_color = Color(0, 11.708403, 13.469126, 1)
+
+[node name="Wall-4-" type="CollisionShape3D" parent="." unique_id=1307259852]
+transform = Transform3D(-2.2164073e-07, 0.9678602, -0.2514888, 3.7973752e-08, -0.2514888, -0.9678602, -1, -2.2406721e-07, 1.8986876e-08, -0.15272832, 0.24629349, 0.008774565)
+shape = SubResource("BoxShape3D_77a7w")
+debug_color = Color(0, 11.708403, 13.469126, 1)
+
+[node name="Wall-1-2" type="CollisionShape3D" parent="." unique_id=194107966]
+transform = Transform3D(0.7071066, 0.68438065, -0.17782943, 3.797375e-08, -0.2514888, -0.9678602, -0.7071068, 0.6843804, -0.17782943, -0.10502653, 0.24629349, -0.106137335)
+shape = SubResource("BoxShape3D_77a7w")
+debug_color = Color(0, 11.708403, 13.469126, 1)
+
+[node name="Wall-2-2" type="CollisionShape3D" parent="." unique_id=1404106484]
+transform = Transform3D(-0.7071066, -0.6843807, 0.17782944, 3.7973752e-08, -0.2514888, -0.9678602, 0.70710695, -0.68438035, 0.17782941, 0.10134049, 0.24629349, 0.10952406)
+shape = SubResource("BoxShape3D_77a7w")
+debug_color = Color(0, 11.708403, 13.469126, 1)
+
+[node name="Wall-3-2" type="CollisionShape3D" parent="." unique_id=1708564719]
+transform = Transform3D(0.7071069, -0.6843804, 0.17782943, 3.7973752e-08, -0.2514888, -0.9678602, 0.70710665, 0.68438065, -0.17782943, 0.1013405, 0.24629349, -0.10149013)
+shape = SubResource("BoxShape3D_77a7w")
+debug_color = Color(0, 11.708403, 13.469126, 1)
+
+[node name="Wall-4-2" type="CollisionShape3D" parent="." unique_id=37417974]
+transform = Transform3D(-0.70710695, 0.68438035, -0.17782941, 3.7973752e-08, -0.2514888, -0.9678602, -0.7071066, -0.6843807, 0.17782944, -0.105157346, 0.24629349, 0.11404041)
+shape = SubResource("BoxShape3D_77a7w")
+debug_color = Color(0, 11.708403, 13.469126, 1)
+
+[node name="Roof2" type="CollisionShape3D" parent="." unique_id=1128562156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0004014969, 0.48257446, -0.0008443594)
+shape = SubResource("SphereShape3D_rc6p4")
+debug_color = Color(0, 11.708403, 13.469126, 1)

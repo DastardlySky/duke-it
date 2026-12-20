@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://vepxf4j4xrvk"
+path="res://.godot/imported/6. 8 bit harmo [drums].mp3-ce67f72757d48c0ce38440d411b1521d.mp3str"
+
+[deps]
+
+source_file="res://sound/songs/6. 8 bit harmo [drums].mp3"
+dest_files=["res://.godot/imported/6. 8 bit harmo [drums].mp3-ce67f72757d48c0ce38440d411b1521d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

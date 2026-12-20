@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bp7wi73xlhiin"]
+
+[ext_resource type="Script" uid="uid://dm5yjtwgh7nr0" path="res://arrow.gd" id="1_2ndhl"]
+[ext_resource type="ArrayMesh" uid="uid://dd5o6tp14xili" path="res://art/arrow2.obj" id="1_yxswb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yxswb"]
+albedo_color = Color(0.8667368, 0, 0.012631242, 1)
+
+[node name="Arrow" type="Node3D" unique_id=764359070]
+script = ExtResource("1_2ndhl")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1452748514]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0.2757703, 0, 0.3231709)
+material_override = SubResource("StandardMaterial3D_yxswb")
+mesh = ExtResource("1_yxswb")
